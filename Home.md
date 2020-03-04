@@ -1,0 +1,5 @@
+_**Park-It**_ Application aid to provide users with available parking spots nearby. Drivers will be able to easily access the mobile application (Android) from the Play Store. Moreover, the application will detect the user's location (longitude, latitude) and will provide an exact representation within a specific area, marking all the possible parking spots. Adding to that, users will be provided by the possibility of parking space available during a particular time and weather.
+
+Users get full flexibility to cherish the application’s features by register themselves free. ChatBot will be implemented to provide guidance on how to use the app for best results, and other questions which in-expert users could have.  Another important aspect is to update the parking spots info according to the driver’s current location, in fact this module will offer a user-friendly environment, to facilitate the driver even while driving. The project will be extended to different types of device.
+
+_**Currently, this project is in development mode. Team will implement the Machine Learning and AI features in Release 3.0 & 4.0**_
